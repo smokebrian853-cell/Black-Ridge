@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Black Ridge — Freelancer Hub, Task Marketplace & Wholesaling Academy</title>
+  <title>Black Ridge — Marketplace Verification, Full Courses & 2027 Cohort</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     body { font-family: 'Inter', sans-serif; }
     .tab-active {
@@ -19,6 +19,13 @@
       user-select: none;
       pointer-events: none;
     }
+    @keyframes slideInUp {
+      from { transform: translateY(120%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .toast-show {
+      animation: slideInUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
   </style>
 </head>
 <body class="bg-slate-100 text-slate-900 antialiased min-h-screen flex flex-col">
@@ -27,8 +34,8 @@
   <div class="bg-slate-950 text-slate-200 text-xs py-2 px-4">
     <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span><strong>Black Ridge Platform Live</strong> • Next onboarding cohort closes soon</span>
+        <span class="inline-block w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+        <span><strong>2027 Launch Cohort Closing:</strong> Only <span class="text-amber-400 font-bold">5 spots left</span> at current verification rates</span>
       </div>
       <div class="flex items-center gap-3 text-slate-400">
         <span>🔒 SSL Encrypted</span>
@@ -41,7 +48,6 @@
   <!-- Main Sticky Header -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
     <div class="max-w-5xl mx-auto px-4">
-      <!-- Top Row -->
       <div class="py-3 flex items-center justify-between gap-3">
         <div class="flex items-center gap-2.5 cursor-pointer" onclick="switchTab('overview')">
           <div class="w-9 h-9 rounded-lg bg-slate-900 text-amber-400 flex items-center justify-center font-extrabold text-sm tracking-tight shadow-sm">
@@ -49,12 +55,11 @@
           </div>
           <div>
             <span class="font-extrabold text-slate-900 text-base leading-none block">Black Ridge</span>
-            <span class="text-[11px] text-slate-500 font-medium">Marketplace & Wholesaling Hub</span>
+            <span class="text-[11px] text-slate-500 font-medium">Established 2027 Cohort • Marketplace Hub</span>
           </div>
         </div>
 
         <div class="flex items-center gap-2 sm:gap-3">
-          <!-- Market Switcher -->
           <div class="flex items-center bg-slate-100 rounded-lg p-0.5 text-xs font-semibold">
             <button onclick="setMarket('KES')" id="btn-KES" class="px-2 py-1 rounded-md bg-white shadow-sm text-slate-900 transition">KES</button>
             <button onclick="setMarket('NGN')" id="btn-NGN" class="px-2 py-1 rounded-md text-slate-500 hover:text-slate-900 transition">NGN</button>
@@ -62,24 +67,24 @@
           </div>
 
           <button onclick="openSignup('starter')" class="hidden sm:inline-flex items-center bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold text-xs px-3.5 py-2 rounded-lg transition shadow-sm">
-            Unlock Spot
+            Claim Spot
           </button>
         </div>
       </div>
 
       <!-- Multi-Page Navigation Tabs -->
-      <nav class="flex items-center gap-5 sm:gap-7 overflow-x-auto text-sm text-slate-500 no-scrollbar">
+      <nav class="flex items-center gap-5 sm:gap-7 overflow-x-auto text-sm text-slate-500">
         <button onclick="switchTab('overview')" id="tab-overview" class="py-2.5 whitespace-nowrap tab-active transition">
           Overview
+        </button>
+        <button onclick="switchTab('courses')" id="tab-courses" class="py-2.5 whitespace-nowrap hover:text-slate-900 transition">
+          Full Courses (400–1k)
         </button>
         <button onclick="switchTab('tasks')" id="tab-tasks" class="py-2.5 whitespace-nowrap hover:text-slate-900 transition">
           Task & Deal Board
         </button>
-        <button onclick="switchTab('course')" id="tab-course" class="py-2.5 whitespace-nowrap hover:text-slate-900 transition">
-          Wholesaling Course
-        </button>
         <button onclick="switchTab('community')" id="tab-community" class="py-2.5 whitespace-nowrap hover:text-slate-900 transition">
-          Community (142)
+          2027 Reviews (180+)
         </button>
       </nav>
     </div>
@@ -90,457 +95,359 @@
 
     <!-- ==================== TAB 1: OVERVIEW ==================== -->
     <section id="view-overview" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <!-- Left Column (Main Pitch) -->
       <div class="lg:col-span-2 space-y-5">
         <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-          <!-- Visual Hero Banner -->
           <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 p-6 sm:p-8 text-white">
             <div class="flex flex-wrap items-center gap-2 mb-3">
-              <span class="bg-amber-400/15 text-amber-400 border border-amber-400/30 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
-                VERIFIED PLATFORM
+              <span class="bg-amber-400 text-slate-950 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">
+                2027 COHORT LIVE
               </span>
-              <span class="text-xs text-slate-400">Updated Dec 2026</span>
+              <span class="text-xs text-slate-400">Verification + 3-Day Trial</span>
             </div>
             <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">
-              Get Paid for Freelance Tasks & High-Ticket Wholesale Deals.
+              Stop Watching Others Cash Out. Lock In Your 2027 Income Pipeline.
             </h1>
             <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
-              Black Ridge connects hungry freelancers with ready buyers, daily digital tasks (web design, edits, lead outreach), and wholesale property/asset deals where we source the buyer and you earn the commission.
+              Pay a one-time <strong>Marketplace Verification Fee</strong> to filter out time-wasters, unlock our <strong>1-Hour Fast-Track Course</strong>, complete the <strong>3-Day Trial Internship</strong>, and step directly into paid freelance gigs and high-ticket wholesale deals.
             </p>
 
-            <!-- Stat Row -->
             <div class="grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10">
               <div>
                 <span id="stat-rate" class="block text-lg sm:text-xl font-extrabold text-amber-400">KES 200–1k</span>
-                <span class="text-[11px] text-slate-400">Avg. Hourly Task Rate</span>
+                <span class="text-[11px] text-slate-400">Avg. Hourly Rate</span>
               </div>
               <div>
-                <span class="block text-lg sm:text-xl font-extrabold text-white">50%–80%</span>
-                <span class="text-[11px] text-slate-400">Deal Commission Split</span>
+                <span class="block text-lg sm:text-xl font-extrabold text-white">3 Days</span>
+                <span class="text-[11px] text-slate-400">Trial Internship</span>
               </div>
               <div>
-                <span class="block text-lg sm:text-xl font-extrabold text-emerald-400">140+</span>
-                <span class="text-[11px] text-slate-400">Active Members</span>
+                <span class="block text-lg sm:text-xl font-extrabold text-emerald-400">180+</span>
+                <span class="text-[11px] text-slate-400">Verified Members</span>
               </div>
             </div>
           </div>
 
-          <!-- Trust / Security Bar -->
           <div class="bg-slate-50 px-5 py-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
-            <span class="flex items-center gap-1.5">✅ <strong>Secure Checkout</strong> via Paystack (M-Pesa / Cards)</span>
-            <span class="flex items-center gap-1.5">🛡️ <strong>Vetted Buyer Leads</strong> before listing</span>
-            <span class="flex items-center gap-1.5">⚡ <strong>Instant Onboarding</strong> after sign-up</span>
+            <span class="flex items-center gap-1.5">✅ <strong>Real Verification</strong> — no spam bots</span>
+            <span class="flex items-center gap-1.5">🛡️ <strong>Paystack Secured</strong> (M-Pesa / Cards)</span>
+            <span class="flex items-center gap-1.5">⚡ <strong>Instant Delivery</strong></span>
           </div>
         </div>
 
-        <!-- How It Works -->
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
-          <h2 class="font-bold text-slate-900 text-lg">How Black Ridge Works</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
-              <span class="inline-flex w-6 h-6 rounded-full bg-slate-900 text-amber-400 text-xs font-bold items-center justify-center">1</span>
-              <h3 class="font-bold text-sm text-slate-900">Sign Up & Unlock</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">Create your freelancer profile and pick your access tier via secure Paystack checkout.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
-              <span class="inline-flex w-6 h-6 rounded-full bg-slate-900 text-amber-400 text-xs font-bold items-center justify-center">2</span>
-              <h3 class="font-bold text-sm text-slate-900">Claim a Task or Deal</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">Pick daily web/digital tasks or grab a wholesale asset lead with buyer info already matched.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
-              <span class="inline-flex w-6 h-6 rounded-full bg-slate-900 text-amber-400 text-xs font-bold items-center justify-center">3</span>
-              <h3 class="font-bold text-sm text-slate-900">Deliver & Get Paid</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">Submit work or close the deal with our scripts and receive fast M-Pesa, bank, or USD payout.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Mini Community Preview -->
+        <!-- 3-Day Internship Evaluation -->
         <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
           <div class="flex items-center justify-between">
-            <h2 class="font-bold text-slate-900 text-lg">Recent Member Activity</h2>
-            <button onclick="switchTab('community')" class="text-xs font-bold text-slate-900 underline hover:text-amber-600">
-              View all 142 discussions →
-            </button>
+            <h2 class="font-bold text-slate-900 text-lg">Your 3-Day Internship Qualification</h2>
+            <span class="text-xs font-bold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full">Fast-Track</span>
           </div>
-          <div class="space-y-3">
-            <div class="p-3.5 rounded-xl border border-slate-100 bg-slate-50 flex gap-3">
-              <div class="w-9 h-9 rounded-full bg-emerald-700 text-white font-bold text-xs flex items-center justify-center shrink-0">KM</div>
-              <div class="space-y-1">
-                <div class="flex items-center gap-2">
-                  <span class="font-bold text-sm text-slate-900">Kevin Mwangi</span>
-                  <span class="text-[11px] bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded font-semibold">Verified</span>
-                  <span class="text-xs text-slate-400">2h ago</span>
-                </div>
-                <p class="text-xs sm:text-sm text-slate-700">
-                  Just wrapped a 1-page salon website brief from the Nakuru task feed. Customer loved the WhatsApp button setup—easy KES 2,500 on a Saturday afternoon.
-                </p>
-              </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <span class="inline-flex px-2 py-0.5 rounded bg-slate-900 text-amber-400 text-[11px] font-bold">DAY 1</span>
+              <h3 class="font-bold text-sm text-slate-900">1-Hour Crash Course</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">Master our task workflow, WhatsApp buyer scripts, and wholesale basics in 60 minutes flat.</p>
             </div>
-            <div class="p-3.5 rounded-xl border border-slate-100 bg-slate-50 flex gap-3">
-              <div class="w-9 h-9 rounded-full bg-indigo-700 text-white font-bold text-xs flex items-center justify-center shrink-0">AO</div>
-              <div class="space-y-1">
-                <div class="flex items-center gap-2">
-                  <span class="font-bold text-sm text-slate-900">Adebayo Okafor</span>
-                  <span class="text-[11px] bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-semibold">Pro Member</span>
-                  <span class="text-xs text-slate-400">5h ago</span>
-                </div>
-                <p class="text-xs sm:text-sm text-slate-700">
-                  The wholesaling module on how to pitch asset buyers without sounding desperate actually works. Got my first reply within 20 minutes of sending the script.
-                </p>
-              </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <span class="inline-flex px-2 py-0.5 rounded bg-slate-900 text-amber-400 text-[11px] font-bold">DAY 2</span>
+              <h3 class="font-bold text-sm text-slate-900">Live Evaluation Task</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">Complete one real trial task so we verify your speed, quality, and reliability.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+              <span class="inline-flex px-2 py-0.5 rounded bg-emerald-700 text-white text-[11px] font-bold">DAY 3</span>
+              <h3 class="font-bold text-sm text-slate-900">Verified & Earning</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">Unlock the paid task board and match wholesale assets with our ready buyer pool.</p>
             </div>
           </div>
+        </div>
+
+        <!-- Spicy Full Courses Preview Strip -->
+        <div class="bg-slate-900 rounded-2xl p-5 sm:p-6 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
+          <div class="space-y-1">
+            <span class="text-amber-400 text-[11px] font-extrabold uppercase tracking-wider">Want to Skip the Queue?</span>
+            <h3 class="text-lg font-extrabold">Full Courses & Direct Buyer Pool (KES 400 – 1,000)</h3>
+            <p class="text-xs text-slate-300">Unlock step-by-step blueprints, high-ticket deal scripts, and priority placement for 2027.</p>
+          </div>
+          <button onclick="switchTab('courses')" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs px-4 py-2.5 rounded-xl shrink-0 transition">
+            View Full Courses →
+          </button>
         </div>
       </div>
 
-      <!-- Right Column (Sticky Membership & Unlock Card) -->
+      <!-- Right Column: Sticky Verification Card -->
       <aside class="space-y-4">
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm lg:sticky lg:top-28 space-y-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm lg:sticky lg:top-28 space-y-3.5">
           <div class="flex items-center justify-between">
-            <span class="font-extrabold text-slate-900 text-base">Black Ridge Hub</span>
-            <span class="text-xs font-bold text-amber-500">★★★★★ 4.9</span>
+            <span class="font-extrabold text-slate-900 text-base">Join Black Ridge</span>
+            <span class="text-xs font-bold text-red-600 bg-red-50 px-2 py-0.5 rounded">5 Spots Left</span>
           </div>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Unlock instant access to the verified task board, wholesale buyer leads, scripts, and member community.
-          </p>
+          <p class="text-xs text-slate-600">Select your access level. Takes 10 seconds via Paystack.</p>
 
-          <div class="space-y-2.5 pt-1">
-            <!-- Starter Tier -->
-            <div class="border border-slate-200 rounded-xl p-3.5 hover:border-amber-400 transition">
+          <div class="space-y-2.5">
+            <div class="border border-slate-200 rounded-xl p-3 hover:border-amber-400 transition">
               <div class="flex justify-between items-center mb-1">
-                <span class="font-bold text-sm text-slate-900">Starter Access</span>
-                <span id="side-starter-price" class="font-extrabold text-sm text-slate-900">KES 150</span>
+                <span class="font-bold text-sm text-slate-900">Starter Verification</span>
+                <span id="price-starter" class="font-extrabold text-sm text-slate-900">KES 150</span>
               </div>
-              <p class="text-[11px] text-slate-500 mb-3">Full task board, basic deal leads & community access.</p>
-              <button onclick="openSignup('starter')" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold text-xs py-2.5 rounded-lg transition shadow-sm">
-                Unlock Starter Spot
+              <p class="text-[11px] text-slate-500 mb-2">1-Hour Course + 3-Day Trial.</p>
+              <button onclick="openSignup('starter')" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold text-xs py-2 rounded-lg transition">
+                Pay & Start Trial
               </button>
             </div>
 
-            <!-- Pro + Course Tier -->
-            <div class="border-2 border-slate-900 rounded-xl p-3.5 bg-slate-50 relative">
-              <span class="absolute -top-2.5 right-3 bg-slate-900 text-amber-400 text-[10px] font-bold px-2 py-0.5 rounded-full">
-                BEST VALUE
-              </span>
+            <div class="border-2 border-slate-900 rounded-xl p-3 bg-slate-50 relative">
+              <span class="absolute -top-2 right-3 bg-slate-900 text-amber-400 text-[9px] font-bold px-2 py-0.5 rounded-full">MOST POPULAR</span>
               <div class="flex justify-between items-center mb-1">
-                <span class="font-bold text-sm text-slate-900">Pro + Course Tier</span>
-                <span id="side-pro-price" class="font-extrabold text-sm text-slate-900">KES 200</span>
+                <span class="font-bold text-sm text-slate-900">Priority Verification</span>
+                <span id="price-priority" class="font-extrabold text-sm text-slate-900">KES 200</span>
               </div>
-              <p class="text-[11px] text-slate-600 mb-3">Priority web gigs, high-ticket buyer leads + full Wholesaling Course.</p>
-              <button onclick="openSignup('pro')" class="w-full bg-slate-900 hover:bg-slate-800 text-amber-400 font-bold text-xs py-2.5 rounded-lg transition shadow-sm">
-                Unlock Pro + Course
+              <p class="text-[11px] text-slate-600 mb-2">Fast-track review + extra outreach scripts.</p>
+              <button onclick="openSignup('priority')" class="w-full bg-slate-900 hover:bg-slate-800 text-amber-400 font-bold text-xs py-2 rounded-lg transition">
+                Unlock Priority
               </button>
             </div>
-          </div>
 
-          <div class="pt-2 border-t border-slate-100 text-[11px] text-slate-500 space-y-1">
-            <div class="flex items-center gap-1.5">🔒 <span>Paystack secured checkout</span></div>
-            <div class="flex items-center gap-1.5">📱 <span>Supports M-Pesa, Visa, Mastercard</span></div>
-            <div class="flex items-center gap-1.5">💬 <span>Instant WhatsApp / hub onboarding</span></div>
+            <button onclick="switchTab('courses')" class="w-full border border-dashed border-slate-300 hover:border-amber-500 text-slate-700 font-bold text-xs py-2.5 rounded-xl transition">
+              🔥 See Full Courses (KES 400 / 800 / 1,000)
+            </button>
           </div>
         </div>
       </aside>
     </section>
 
-    <!-- ==================== TAB 2: TASK & DEAL BOARD ==================== -->
+    <!-- ==================== TAB 2: FULL COURSES (400 / 800 / 1000) ==================== -->
+    <section id="view-courses" class="hidden space-y-6">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="bg-amber-400 text-slate-950 text-[11px] font-extrabold px-3 py-1 rounded-full uppercase">2027 Skill & Income Bundles</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Full Courses Built to Pay for Themselves Fast</h2>
+        <p class="text-sm text-slate-600">No theory bloat. Pick the exact blueprint that matches how aggressively you want to scale inside Black Ridge.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- KES 400 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="text-xs font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded">STARTER BUNDLE</span>
+            <h3 class="text-xl font-extrabold text-slate-900">Full Wholesaling Course</h3>
+            <div class="text-3xl font-black text-slate-900">KES 400 <span class="text-xs font-medium text-slate-500">one-time</span></div>
+            <ul class="text-xs text-slate-600 space-y-2 pt-2">
+              <li>✅ 6 Full Modules: Zero-Capital Wholesaling</li>
+              <li>✅ Finding undervalued assets & motivated sellers</li>
+              <li>✅ Ready WhatsApp pitch & follow-up scripts</li>
+              <li>✅ Includes Starter 3-Day Trial entry</li>
+            </ul>
+          </div>
+          <button onclick="openSignup('course400')" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 rounded-xl transition">
+            Unlock Course — KES 400
+          </button>
+        </div>
+
+        <!-- KES 800 -->
+        <div class="bg-white rounded-2xl border-2 border-amber-400 p-6 shadow-md flex flex-col justify-between space-y-5 relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-400 text-slate-950 text-[10px] font-black px-3 py-1 rounded-full uppercase">Best Seller</span>
+          <div class="space-y-3">
+            <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-1 rounded">ACCELERATOR</span>
+            <h3 class="text-xl font-extrabold text-slate-900">Pro Deal & Web Accelerator</h3>
+            <div class="text-3xl font-black text-slate-900">KES 800 <span class="text-xs font-medium text-slate-500">one-time</span></div>
+            <ul class="text-xs text-slate-700 space-y-2 pt-2 font-medium">
+              <li>🔥 Everything in the KES 400 Course</li>
+              <li>🔥 Web Design Client-Closing Blueprint</li>
+              <li>🔥 Priority access to high-paying daily gigs</li>
+              <li>🔥 Direct buyer matching templates</li>
+            </ul>
+          </div>
+          <button onclick="openSignup('course800')" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm py-3 rounded-xl transition shadow-sm">
+            Unlock Accelerator — KES 800
+          </button>
+        </div>
+
+        <!-- KES 1,000 -->
+        <div class="bg-slate-950 text-white rounded-2xl p-6 shadow-xl flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <span class="text-xs font-bold text-amber-400 bg-amber-400/15 border border-amber-400/30 px-2.5 py-1 rounded">VIP MASTERMIND</span>
+            <h3 class="text-xl font-extrabold text-white">All-Access + Direct Buyer Pool</h3>
+            <div class="text-3xl font-black text-amber-400">KES 1,000 <span class="text-xs font-medium text-slate-400">one-time</span></div>
+            <ul class="text-xs text-slate-300 space-y-2 pt-2">
+              <li>👑 Everything in KES 400 & KES 800 bundles</li>
+              <li>👑 VIP Direct Buyer Pool (Kenyan, NGN & USD)</li>
+              <li>👑 Fast-tracked Day-1 approval review</li>
+              <li>👑 Full 2027 updates included free forever</li>
+            </ul>
+          </div>
+          <button onclick="openSignup('course1000')" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm py-3 rounded-xl transition">
+            Go VIP — KES 1,000
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: TASK & DEAL BOARD ==================== -->
     <section id="view-tasks" class="hidden space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="text-xl font-extrabold text-slate-900">Live Task & Wholesale Deal Board</h2>
-          <p class="text-sm text-slate-600">Preview of open listings. Unlock your spot to view buyer contacts and claim tasks.</p>
+          <p class="text-sm text-slate-600">Preview of tasks unlocked after verification & trial evaluation.</p>
         </div>
-        <button onclick="openSignup('pro')" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold text-xs px-4 py-2.5 rounded-lg shadow-sm">
+        <button onclick="openSignup('priority')" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-bold text-xs px-4 py-2.5 rounded-lg shadow-sm">
           🔒 Unlock Full Board
         </button>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <!-- Open Task 1 -->
         <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
           <div class="flex justify-between items-start">
             <span class="bg-blue-50 text-blue-700 text-[11px] font-bold px-2 py-0.5 rounded">WEB DESIGN</span>
             <span class="font-extrabold text-sm text-emerald-700">KES 800 / hr</span>
           </div>
           <h3 class="font-bold text-slate-900">1-Page Product Catalog w/ WhatsApp Checkout</h3>
-          <p class="text-xs text-slate-600">Local shoe vendor needs a clean mobile catalog where buyers click straight to WhatsApp. Assets ready.</p>
+          <p class="text-xs text-slate-600">Local vendor needs a clean mobile catalog where buyers order straight on WhatsApp.</p>
           <div class="pt-2 border-t border-slate-100 flex items-center justify-between">
             <span class="text-xs text-slate-400 locked-blur">Contact: +254 712 XXX XXX</span>
             <button onclick="openSignup('starter')" class="text-xs font-bold text-slate-900 underline">Unlock to Claim</button>
           </div>
         </div>
 
-        <!-- Open Deal 2 -->
         <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
           <div class="flex justify-between items-start">
             <span class="bg-amber-50 text-amber-800 text-[11px] font-bold px-2 py-0.5 rounded">WHOLESALE ASSET</span>
             <span class="font-extrabold text-sm text-emerald-700">60% Comm.</span>
           </div>
           <h3 class="font-bold text-slate-900">Commercial Plot Lead — Nakuru Outskirts</h3>
-          <p class="text-xs text-slate-600">Owner motivated to sell below market value. Pre-vetted buyer list included inside the Pro board.</p>
+          <p class="text-xs text-slate-600">Motivated seller below market value. Vetted buyer pool inside Priority & VIP tiers.</p>
           <div class="pt-2 border-t border-slate-100 flex items-center justify-between">
             <span class="text-xs text-slate-400 locked-blur">Buyer Pool: 4 Verified Leads</span>
-            <button onclick="openSignup('pro')" class="text-xs font-bold text-amber-600 underline">Unlock w/ Pro</button>
-          </div>
-        </div>
-
-        <!-- Open Task 3 -->
-        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
-          <div class="flex justify-between items-start">
-            <span class="bg-purple-50 text-purple-700 text-[11px] font-bold px-2 py-0.5 rounded">CONTENT / EDITS</span>
-            <span class="font-extrabold text-sm text-emerald-700">KES 400 / hr</span>
-          </div>
-          <h3 class="font-bold text-slate-900">Short-Form TikTok / Reels Video Edits (Batch of 5)</h3>
-          <p class="text-xs text-slate-600">CapCut edits with clean captions and hook pacing for a growing Lagos e-commerce brand.</p>
-          <div class="pt-2 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-xs text-slate-400 locked-blur">Brief: drive.google.com/xxx</span>
-            <button onclick="openSignup('starter')" class="text-xs font-bold text-slate-900 underline">Unlock to Claim</button>
-          </div>
-        </div>
-
-        <!-- Open Task 4 -->
-        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
-          <div class="flex justify-between items-start">
-            <span class="bg-emerald-50 text-emerald-700 text-[11px] font-bold px-2 py-0.5 rounded">INTERNATIONAL</span>
-            <span class="font-extrabold text-sm text-emerald-700">$6 / hr</span>
-          </div>
-          <h3 class="font-bold text-slate-900">Lead Outreach & DM Follow-Ups (B2B)</h3>
-          <p class="text-xs text-slate-600">Send pre-written outreach messages to verified local business prospects and book intro calls.</p>
-          <div class="pt-2 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-xs text-slate-400 locked-blur">CRM Sheet: Locked</span>
-            <button onclick="openSignup('pro')" class="text-xs font-bold text-amber-600 underline">Unlock w/ Pro</button>
+            <button onclick="openSignup('course1000')" class="text-xs font-bold text-amber-600 underline">VIP Access</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== TAB 3: WHOLESALING COURSE ==================== -->
-    <section id="view-course" class="hidden space-y-5">
-      <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div class="space-y-2 max-w-xl">
-          <span class="bg-amber-400 text-slate-950 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full">
-            INCLUDED IN PRO TIER
-          </span>
-          <h2 class="text-2xl font-extrabold">The Black Ridge Wholesaling & Commission Playbook</h2>
-          <p class="text-sm text-slate-300">
-            6 straight-to-the-point modules showing you how to source undervalued properties and high-value assets, match them with our ready buyers, and collect 50%–80% commissions without spending your own capital.
-          </p>
-        </div>
-        <button onclick="openSignup('pro')" class="bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm px-5 py-3 rounded-xl shrink-0 shadow-sm">
-          Unlock Course + Pro →
-        </button>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="bg-white rounded-xl border border-slate-200 p-4 flex gap-3.5 items-start">
-          <div class="w-8 h-8 rounded-lg bg-slate-100 font-bold text-slate-900 text-xs flex items-center justify-center shrink-0">01</div>
-          <div>
-            <h3 class="font-bold text-sm text-slate-900">Wholesaling Basics (Zero Capital)</h3>
-            <p class="text-xs text-slate-600 mt-1">How assignment contracts and commission splits work legally for freelancers.</p>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl border border-slate-200 p-4 flex gap-3.5 items-start">
-          <div class="w-8 h-8 rounded-lg bg-slate-100 font-bold text-slate-900 text-xs flex items-center justify-center shrink-0">02</div>
-          <div>
-            <h3 class="font-bold text-sm text-slate-900">Finding Motivated Sellers & Assets</h3>
-            <p class="text-xs text-slate-600 mt-1">Spot undervalued plots, vehicles, electronics, and business inventory fast.</p>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl border border-slate-200 p-4 flex gap-3.5 items-start">
-          <div class="w-8 h-8 rounded-lg bg-slate-100 font-bold text-slate-900 text-xs flex items-center justify-center shrink-0">03</div>
-          <div>
-            <h3 class="font-bold text-sm text-slate-900">Matching Deals to Our Buyer Pool</h3>
-            <p class="text-xs text-slate-600 mt-1">How to package deal specs so vetted buyers commit quickly.</p>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl border border-slate-200 p-4 flex gap-3.5 items-start">
-          <div class="w-8 h-8 rounded-lg bg-slate-100 font-bold text-slate-900 text-xs flex items-center justify-center shrink-0">04</div>
-          <div>
-            <h3 class="font-bold text-sm text-slate-900">Outreach Scripts That Get Replies</h3>
-            <p class="text-xs text-slate-600 mt-1">Copy-paste WhatsApp, DM, and call scripts tested on Kenyan & Nigerian markets.</p>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl border border-slate-200 p-4 flex gap-3.5 items-start">
-          <div class="w-8 h-8 rounded-lg bg-slate-100 font-bold text-slate-900 text-xs flex items-center justify-center shrink-0">05</div>
-          <div>
-            <h3 class="font-bold text-sm text-slate-900">Pricing Freelance Web & Digital Gigs</h3>
-            <p class="text-xs text-slate-600 mt-1">Turn small KES 500/hr tasks into repeat monthly business clients.</p>
-          </div>
-        </div>
-        <div class="bg-white rounded-xl border border-slate-200 p-4 flex gap-3.5 items-start">
-          <div class="w-8 h-8 rounded-lg bg-slate-100 font-bold text-slate-900 text-xs flex items-center justify-center shrink-0">06</div>
-          <div>
-            <h3 class="font-bold text-sm text-slate-900">Safe Escrow & Fast Payouts</h3>
-            <p class="text-xs text-slate-600 mt-1">Protect your commission on every deal before handing over buyer introductions.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== TAB 4: COMMUNITY & REVIEWS ==================== -->
+    <!-- ==================== TAB 4: 2027 REVIEWS ==================== -->
     <section id="view-community" class="hidden space-y-4">
       <div class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-wrap items-center justify-between gap-3 shadow-sm">
         <div>
-          <h2 class="text-lg font-extrabold text-slate-900">Community Feed & Member Reviews</h2>
-          <p class="text-xs text-slate-500">Read real threads from freelancers and dealmakers inside Black Ridge.</p>
+          <h2 class="text-lg font-extrabold text-slate-900">Established 2027 Cohort Reviews</h2>
+          <p class="text-xs text-slate-500">Rated 4.9/5 by 180+ freelancers and dealmakers across Kenya, Nigeria & abroad.</p>
         </div>
-        <button onclick="openSignup('starter')" class="bg-slate-900 text-amber-400 font-bold text-xs px-4 py-2.5 rounded-lg">
-          Unlock to Post & Comment
+        <button onclick="openSignup('priority')" class="bg-slate-900 text-amber-400 font-bold text-xs px-4 py-2.5 rounded-lg">
+          Join the Feed
         </button>
       </div>
 
-      <!-- Review / Post 1 -->
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-sm">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2.5 shadow-sm">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-bold text-sm flex items-center justify-center">KM</div>
-            <div>
-              <div class="font-bold text-sm text-slate-900">Kevin Mwangi <span class="text-amber-500 ml-1">★★★★★</span></div>
-              <div class="text-xs text-slate-500">Nakuru, KE • Posted 2 hours ago</div>
-            </div>
+          <div>
+            <span class="font-bold text-sm text-slate-900">Kevin Mwangi</span>
+            <span class="text-amber-500 text-xs ml-2">★★★★★</span>
+            <div class="text-xs text-slate-500">Nakuru, KE • Verified 2027 Member</div>
           </div>
-          <span class="text-[11px] bg-slate-100 text-slate-600 font-semibold px-2 py-0.5 rounded">Task Win</span>
+          <span class="text-[11px] bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded">KES 1,000 VIP</span>
         </div>
         <p class="text-sm text-slate-700 leading-relaxed">
-          Honestly I joined skeptical because KES 200 felt too low. But the layout and buyer leads are actually clean. Picked up a small landing page edit for a barbershop owner and got paid via M-Pesa the same evening.
+          "Best KES 1,000 I've spent all year. The buyer pool alone saved me weeks of cold pitching. Going into 2027 with two repeat web clients I found right here."
         </p>
-        <div class="text-xs text-slate-500 pt-2 border-t border-slate-100 flex gap-4">
-          <span>👍 24 Likes</span>
-          <span>💬 6 Comments</span>
-        </div>
       </div>
 
-      <!-- Review / Post 2 -->
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-sm">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2.5 shadow-sm">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-indigo-700 text-white font-bold text-sm flex items-center justify-center">AO</div>
-            <div>
-              <div class="font-bold text-sm text-slate-900">Adebayo Okafor <span class="text-amber-500 ml-1">★★★★★</span></div>
-              <div class="text-xs text-slate-500">Lagos, NG • Posted 5 hours ago</div>
-            </div>
+          <div>
+            <span class="font-bold text-sm text-slate-900">Adebayo Okafor</span>
+            <span class="text-amber-500 text-xs ml-2">★★★★★</span>
+            <div class="text-xs text-slate-500">Lagos, NG • Accelerator Graduate</div>
           </div>
-          <span class="text-[11px] bg-amber-50 text-amber-800 font-semibold px-2 py-0.5 rounded">Wholesaling</span>
+          <span class="text-[11px] bg-amber-50 text-amber-800 font-bold px-2 py-0.5 rounded">KES 800 Pro</span>
         </div>
         <p class="text-sm text-slate-700 leading-relaxed">
-          Module 4 of the wholesaling course alone is worth way more than the entry fee. The WhatsApp outreach script doesn't sound like spam at all—sellers actually reply with real numbers.
+          "Straight fire. The WhatsApp outreach scripts in the wholesaling course actually get replies instead of left on read. Passed my 3-day trial easy."
         </p>
-        <div class="text-xs text-slate-500 pt-2 border-t border-slate-100 flex gap-4">
-          <span>👍 39 Likes</span>
-          <span>💬 11 Comments</span>
-        </div>
       </div>
 
-      <!-- Review / Post 3 -->
-      <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-sm">
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2.5 shadow-sm">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-rose-700 text-white font-bold text-sm flex items-center justify-center">NW</div>
-            <div>
-              <div class="font-bold text-sm text-slate-900">Nairobi Dev Studio (Njeri W.) <span class="text-amber-500 ml-1">★★★★★</span></div>
-              <div class="text-xs text-slate-500">Nairobi, KE • Yesterday</div>
-            </div>
+          <div>
+            <span class="font-bold text-sm text-slate-900">Brian K.</span>
+            <span class="text-amber-500 text-xs ml-2">★★★★★</span>
+            <div class="text-xs text-slate-500">Nairobi, KE • Verified Freelancer</div>
           </div>
-          <span class="text-[11px] bg-blue-50 text-blue-700 font-semibold px-2 py-0.5 rounded">Pro Member</span>
+          <span class="text-[11px] bg-blue-50 text-blue-700 font-bold px-2 py-0.5 rounded">KES 400 Course</span>
         </div>
         <p class="text-sm text-slate-700 leading-relaxed">
-          Way better than fighting 200 bidders on global freelance sites for $3 jobs. Here the buyers are local or African-friendly, Paystack checkout is smooth, and tasks are straightforward.
+          "Started on KES 150 just to test if it was real, upgraded to the KES 400 full course the same evening. Already made it back on my first landing page task."
         </p>
-        <div class="text-xs text-slate-500 pt-2 border-t border-slate-100 flex gap-4">
-          <span>👍 18 Likes</span>
-          <span>💬 4 Comments</span>
-        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Sign-Up & Checkout Modal (Adds Trust Before Paystack) -->
-  <div id="signup-modal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4 relative">
+  <!-- Simple Sign-Up Modal: NAME + EMAIL ONLY -> PAYSTACK -->
+  <div id="signup-modal" class="fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl space-y-4 relative">
       <button onclick="closeSignup()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-900 font-bold text-lg">✕</button>
 
       <div>
-        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Step 1 of 2 • Create Profile</span>
-        <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">Unlock Your Black Ridge Spot</h3>
-        <p id="modal-tier-desc" class="text-xs text-slate-500 mt-1">Selected: Starter Access — KES 150 (One-time)</p>
+        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Instant Access</span>
+        <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">Unlock Black Ridge</h3>
+        <p id="modal-tier-desc" class="text-xs text-slate-600 mt-1 font-medium">Starter Verification — KES 150</p>
       </div>
 
       <form onsubmit="proceedToPaystack(event)" class="space-y-3">
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
-          <input required type="text" placeholder="e.g. David Kamau" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+          <input required type="text" placeholder="Your name" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label>
-          <input required type="email" placeholder="you@example.com" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">WhatsApp / Phone Number</label>
-          <input required type="tel" placeholder="+254 7XX XXX XXX" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Primary Focus</label>
-          <select class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-400">
-            <option>Web Design & Digital Tasks</option>
-            <option>Wholesaling & Deal Closing</option>
-            <option>Video Editing / Content</option>
-            <option>Lead Outreach & Sales</option>
-          </select>
+          <input required type="email" placeholder="you@example.com" class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
         </div>
 
-        <button type="submit" id="modal-submit-btn" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm py-3 rounded-xl shadow-sm transition mt-2">
-          Continue to Secure Paystack Checkout →
+        <button type="submit" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm py-3 rounded-xl shadow-sm transition mt-2">
+          Continue to Paystack →
         </button>
       </form>
       <p class="text-[11px] text-center text-slate-400">
-        🔒 Redirects to encrypted Paystack payment page. Instant access upon confirmation.
+        🔒 Encrypted Paystack checkout • Instant redirect after payment.
       </p>
+    </div>
+  </div>
+
+  <!-- Live Pop-Up Payment Notification Toast -->
+  <div id="live-toast" class="fixed bottom-4 left-4 z-40 hidden max-w-xs bg-white border border-slate-200 rounded-xl shadow-xl p-3 flex items-center gap-3">
+    <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 font-bold text-xs flex items-center justify-center shrink-0">✓</div>
+    <div class="text-xs leading-snug">
+      <div class="font-bold text-slate-900" id="toast-user">David M. (Nakuru)</div>
+      <div class="text-slate-600" id="toast-action">Unlocked VIP Bundle — KES 1,000</div>
+      <div class="text-[10px] text-emerald-600 font-semibold mt-0.5" id="toast-time">Just now • Verified via Paystack</div>
     </div>
   </div>
 
   <footer class="bg-white border-t border-slate-200 mt-10 py-6 px-4 text-center text-xs text-slate-500">
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-      <span>© 2026 Black Ridge Marketplace. All rights reserved.</span>
-      <span>Payments securely processed via Paystack • Support available inside onboarding</span>
+      <span>© 2026–2027 Black Ridge Marketplace. All rights reserved.</span>
+      <span>Payments securely processed via Paystack</span>
     </div>
   </footer>
 
   <script>
-    const MARKETS = {
-      KES: {
-        statRate: "KES 200–1k",
-        starterPrice: "KES 150",
-        proPrice: "KES 200",
-        starterLink: "https://paystack.shop/pay/xawjkn4j69",
-        proLink: "https://paystack.shop/pay/iogmij1wn0"
-      },
-      NGN: {
-        statRate: "₦2.5k–12k",
-        starterPrice: "₦1,600",
-        proPrice: "₦2,200",
-        starterLink: "https://paystack.shop/pay/xawjkn4j69",
-        proLink: "https://paystack.shop/pay/iogmij1wn0"
-      },
-      USD: {
-        statRate: "$2–$10+",
-        starterPrice: "$1.50",
-        proPrice: "$2.00",
-        starterLink: "https://paystack.shop/pay/yourbrandstarter",
-        proLink: "https://paystack.shop/pay/iogmij1wn0"
-      }
+    // All 5 live Paystack checkout links
+    const TIERS = {
+      starter:    { label: "Starter Verification — KES 150",         url: "https://paystack.shop/pay/xawjkn4j69" },
+      priority:   { label: "Priority Verification — KES 200",        url: "https://paystack.shop/pay/iogmij1wn0" },
+      course400:  { label: "Full Wholesaling Course — KES 400",      url: "https://paystack.shop/pay/3r-naqty4b" },
+      course800:  { label: "Pro Deal & Web Accelerator — KES 800",   url: "https://paystack.shop/pay/v7-hralaz1" },
+      course1000: { label: "VIP All-Access + Buyer Pool — KES 1,000", url: "https://paystack.shop/pay/-7jmmbx0m8" }
     };
 
-    let currentMarket = "KES";
+    const MARKETS = {
+      KES: { statRate: "KES 200–1k", starter: "KES 150", priority: "KES 200" },
+      NGN: { statRate: "₦2.5k–12k",  starter: "₦1,600",  priority: "₦2,200" },
+      USD: { statRate: "$2–$10+",    starter: "$1.50",   priority: "$2.00" }
+    };
+
     let selectedTier = "starter";
 
     function setMarket(code) {
-      currentMarket = code;
       const m = MARKETS[code];
       document.getElementById("stat-rate").textContent = m.statRate;
-      document.getElementById("side-starter-price").textContent = m.starterPrice;
-      document.getElementById("side-pro-price").textContent = m.proPrice;
-
+      document.getElementById("price-starter").textContent = m.starter;
+      document.getElementById("price-priority").textContent = m.priority;
       ["KES", "NGN", "USD"].forEach(k => {
         const btn = document.getElementById("btn-" + k);
         btn.className = k === code
@@ -550,7 +457,7 @@
     }
 
     function switchTab(tab) {
-      ["overview", "tasks", "course", "community"].forEach(t => {
+      ["overview", "courses", "tasks", "community"].forEach(t => {
         document.getElementById("view-" + t).classList.add("hidden");
         document.getElementById("tab-" + t).classList.remove("tab-active");
       });
@@ -561,11 +468,7 @@
 
     function openSignup(tier) {
       selectedTier = tier;
-      const m = MARKETS[currentMarket];
-      const label = tier === "pro"
-        ? `Selected: Pro + Wholesaling Course — ${m.proPrice} (One-time)`
-        : `Selected: Starter Access — ${m.starterPrice} (One-time)`;
-      document.getElementById("modal-tier-desc").textContent = label;
+      document.getElementById("modal-tier-desc").textContent = TIERS[tier].label;
       const modal = document.getElementById("signup-modal");
       modal.classList.remove("hidden");
       modal.classList.add("flex");
@@ -579,11 +482,41 @@
 
     function proceedToPaystack(e) {
       e.preventDefault();
-      const m = MARKETS[currentMarket];
-      const url = selectedTier === "pro" ? m.proLink : m.starterLink;
-      window.open(url, "_blank", "noopener");
+      window.open(TIERS[selectedTier].url, "_blank", "noopener");
       closeSignup();
     }
+
+    // Popping payment activity messages
+    const ACTIVITY = [
+      { user: "Samuel K. (Nairobi)",  action: "Unlocked VIP Bundle — KES 1,000",   time: "1 min ago • Paystack" },
+      { user: "Chinedu O. (Lagos)",   action: "Joined Pro Accelerator — KES 800",  time: "3 mins ago • Paystack" },
+      { user: "Mercy W. (Nakuru)",    action: "Unlocked Full Course — KES 400",    time: "4 mins ago • Paystack" },
+      { user: "Dennis M. (Eldoret)",  action: "Verified Priority Spot — KES 200",  time: "6 mins ago • Paystack" },
+      { user: "Faith N. (Mombasa)",   action: "Started 3-Day Trial — KES 150",     time: "8 mins ago • Paystack" }
+    ];
+
+    let toastIdx = 0;
+    function showLiveToast() {
+      const item = ACTIVITY[toastIdx % ACTIVITY.length];
+      document.getElementById("toast-user").textContent = item.user;
+      document.getElementById("toast-action").textContent = item.action;
+      document.getElementById("toast-time").textContent = item.time;
+      const toast = document.getElementById("live-toast");
+      toast.classList.remove("hidden");
+      toast.classList.add("toast-show");
+
+      setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("toast-show");
+      }, 4500);
+
+      toastIdx++;
+    }
+
+    setTimeout(() => {
+      showLiveToast();
+      setInterval(showLiveToast, 9000);
+    }, 3000);
 
     setMarket("KES");
   </script>
