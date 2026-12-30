@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Ridge — Freelance Tasks, Web Design & Wholesale Deals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Top Urgency Banner -->
+  <div class="bg-slate-900 text-amber-400 text-xs sm:text-sm font-semibold py-2 px-4 text-center">
+    ⚡ Launch Access Open: Lock in your Black Ridge spot today before the next batch closes.
+  </div>
+
+  <!-- Minimal Header with Region Switcher -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-slate-900 text-amber-400 flex items-center justify-center font-extrabold text-sm">
+          BR
+        </div>
+        <span class="font-bold text-slate-900 text-sm sm:text-base">Black Ridge</span>
+      </div>
+
+      <!-- Currency / Market Switcher -->
+      <div class="flex items-center bg-slate-100 rounded-lg p-1 text-xs font-semibold">
+        <button onclick="setMarket('KES')" id="btn-KES" class="px-2.5 py-1 rounded-md bg-white shadow-sm text-slate-900 transition">
+          🇰🇪 KES
+        </button>
+        <button onclick="setMarket('NGN')" id="btn-NGN" class="px-2.5 py-1 rounded-md text-slate-500 hover:text-slate-900 transition">
+          🇳🇬 NGN
+        </button>
+        <button onclick="setMarket('USD')" id="btn-USD" class="px-2.5 py-1 rounded-md text-slate-500 hover:text-slate-900 transition">
+          🌍 USD
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container (Skool-Style High-Trust Column) -->
+  <main class="max-w-3xl mx-auto px-4 py-6 sm:py-10 space-y-6">
+
+    <!-- Title & Social Proof Header -->
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+        Get Paid Daily for Web Design, Digital Tasks & High-Value Deals
+      </h1>
+      <div class="flex flex-wrap items-center gap-3 mt-2 text-sm text-slate-600">
+        <span class="font-bold text-amber-500">★★★★★ 5.0</span>
+        <span>•</span>
+        <span id="earn-subtitle" class="font-semibold text-slate-800">Earn KES 200 – 1,000/hr on active tasks</span>
+        <span>•</span>
+        <span>Verified Freelancer Hub</span>
+      </div>
+    </div>
+
+    <!-- Hero Proof Card -->
+    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+      <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 p-6 sm:p-8 text-white relative">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <span class="inline-block bg-amber-500/20 text-amber-400 border border-amber-500/30 text-xs font-bold px-2.5 py-1 rounded-full">
+              LIVE TASK & DEAL BOARD
+            </span>
+            <p class="text-slate-300 text-xs sm:text-sm uppercase tracking-wider font-semibold">
+              Freelancer Payout Potential
+            </p>
+            <div id="hero-payout" class="text-3xl sm:text-4xl font-extrabold text-white">
+              KES 200 – 1,000 <span class="text-lg font-medium text-amber-400">/ hour</span>
+            </div>
+            <p class="text-xs text-slate-400">
+              Web Design • Social Media • Lead Outreach • Wholesale Asset Closings
+            </p>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-4 min-w-[200px] space-y-2">
+            <div class="flex justify-between text-xs text-slate-300">
+              <span>Active Market</span>
+              <span id="card-market" class="font-bold text-amber-400">Kenya (KES)</span>
+            </div>
+            <div class="flex justify-between text-xs text-slate-300">
+              <span>Entry Fee</span>
+              <span id="card-entry" class="font-bold text-white">KES 150</span>
+            </div>
+            <div class="flex justify-between text-xs text-slate-300">
+              <span>Paystack Checkout</span>
+              <span class="font-bold text-emerald-400">Instant ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Meta Strip -->
+      <div class="grid grid-cols-3 divide-x divide-slate-200 border-t border-slate-200 text-center py-3 text-xs sm:text-sm">
+        <div>
+          <span class="block font-bold text-slate-900">Instant</span>
+          <span class="text-slate-500">Access</span>
+        </div>
+        <div>
+          <span class="block font-bold text-slate-900">M-Pesa / Card</span>
+          <span class="text-slate-500">Via Paystack</span>
+        </div>
+        <div>
+          <span class="block font-bold text-slate-900">24/7</span>
+          <span class="text-slate-500">Task Feed</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Checkout Buttons -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-bold text-slate-900 text-base sm:text-lg">Lock In Your Spot Now</h2>
+        <span class="text-xs font-semibold text-red-600 bg-red-50 px-2.5 py-1 rounded-full">Limited Spots</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <!-- Starter Spot -->
+        <a id="cta-starter" href="https://paystack.shop/pay/xawjkn4j69" target="_blank" rel="noopener"
+           class="block w-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-center py-3.5 px-4 rounded-xl shadow-sm transition">
+          <span id="starter-label" class="block text-base">JOIN STARTER — KES 150</span>
+          <span class="block text-xs font-semibold opacity-80">Instant access to task & buyer board</span>
+        </a>
+
+        <!-- Pro Fast-Track Spot -->
+        <a id="cta-pro" href="https://paystack.shop/pay/iogmij1wn0" target="_blank" rel="noopener"
+           class="block w-full bg-slate-900 hover:bg-slate-800 text-amber-400 font-extrabold text-center py-3.5 px-4 rounded-xl shadow-sm transition">
+          <span id="pro-label" class="block text-base">JOIN PRO — KES 200</span>
+          <span class="block text-xs font-semibold text-slate-300">Priority web design & high-ticket leads</span>
+        </a>
+      </div>
+      <p class="text-center text-xs text-slate-500">
+        Secured by Paystack • Instant onboarding link sent immediately after payment.
+      </p>
+    </div>
+
+    <!-- Value Stack Checklist -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+      <h2 class="font-bold text-slate-900 text-lg">What You Unlock Immediately</h2>
+      <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+        <li class="flex items-start gap-2.5">
+          <span class="text-emerald-600 font-bold">✅</span>
+          <span><strong>Active Freelance Tasks:</strong> Web design, landing pages, video edits, and quick digital gigs paying daily.</span>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <span class="text-emerald-600 font-bold">✅</span>
+          <span><strong>Wholesale & Asset Commissions:</strong> We bring the vetted buyers; you help close high-value deals and keep the commission.</span>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <span class="text-emerald-600 font-bold">✅</span>
+          <span><strong>Multi-Market Access:</strong> Work local Kenyan gigs or tap into Nigerian & international USD client requests.</span>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <span class="text-emerald-600 font-bold">✅</span>
+          <span><strong>Ready Scripts & Onboarding:</strong> Step-by-step templates so you can start delivering even on a phone or laptop.</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Reviews / Social Proof -->
+    <div class="space-y-3">
+      <h2 class="font-bold text-slate-900 text-lg">What Early Hustlers Are Saying</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-2 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-slate-900">Brian K. • Nakuru</span>
+            <span class="text-amber-500 text-xs">★★★★★</span>
+          </div>
+          <p class="text-sm text-slate-600">
+            "Paid KES 200 to test it out and picked up a simple web landing page task the same week. Way better than waiting on crowded global sites."
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-2 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-slate-900">Tunde A. • Lagos</span>
+            <span class="text-amber-500 text-xs">★★★★★</span>
+          </div>
+          <p class="text-sm text-slate-600">
+            "The buyer pipeline is what makes this different. You don't waste days pitching cold clients—you just grab the lead and execute."
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="max-w-3xl mx-auto px-4 py-8 text-center text-xs text-slate-400">
+    © 2026 Black Ridge. All payments processed securely via Paystack.
+  </footer>
+
+  <!-- Dynamic Market & Paystack Links Script -->
+  <script>
+    const MARKETS = {
+      KES: {
+        name: "Kenya (KES)",
+        earnSubtitle: "Earn KES 200 – 1,000/hr on active tasks",
+        heroPayout: 'KES 200 – 1,000 <span class="text-lg font-medium text-amber-400">/ hour</span>',
+        entryDisplay: "KES 150",
+        starterLabel: "JOIN STARTER — KES 150",
+        proLabel: "JOIN PRO — KES 200",
+        starterLink: "https://paystack.shop/pay/xawjkn4j69",
+        proLink: "https://paystack.shop/pay/iogmij1wn0"
+      },
+      NGN: {
+        name: "Nigeria (NGN)",
+        earnSubtitle: "Earn ₦2,500 – ₦12,000/hr on active tasks",
+        heroPayout: '₦2,500 – ₦12,000 <span class="text-lg font-medium text-amber-400">/ hour</span>',
+        entryDisplay: "₦1,600",
+        starterLabel: "JOIN STARTER — ₦1,600",
+        proLabel: "JOIN PRO — ₦2,200",
+        starterLink: "https://paystack.shop/pay/xawjkn4j69",
+        proLink: "https://paystack.shop/pay/iogmij1wn0"
+      },
+      USD: {
+        name: "International (USD)",
+        earnSubtitle: "Earn $2 – $10+/hr & high-ticket commissions",
+        heroPayout: '$2 – $10+ <span class="text-lg font-medium text-amber-400">/ hour</span>',
+        entryDisplay: "$1.50",
+        starterLabel: "JOIN STARTER — $1.50",
+        proLabel: "JOIN PRO — $2.00",
+        starterLink: "https://paystack.shop/pay/yourbrandstarter",
+        proLink: "https://paystack.shop/pay/iogmij1wn0"
+      }
+    };
+
+    function setMarket(code) {
+      const m = MARKETS[code];
+      document.getElementById("earn-subtitle").textContent = m.earnSubtitle;
+      document.getElementById("hero-payout").innerHTML = m.heroPayout;
+      document.getElementById("card-market").textContent = m.name;
+      document.getElementById("card-entry").textContent = m.entryDisplay;
+      document.getElementById("starter-label").textContent = m.starterLabel;
+      document.getElementById("pro-label").textContent = m.proLabel;
+      document.getElementById("cta-starter").href = m.starterLink;
+      document.getElementById("cta-pro").href = m.proLink;
+
+      ["KES", "NGN", "USD"].forEach(k => {
+        const btn = document.getElementById("btn-" + k);
+        if (k === code) {
+          btn.className = "px-2.5 py-1 rounded-md bg-white shadow-sm text-slate-900 transition";
+        } else {
+          btn.className = "px-2.5 py-1 rounded-md text-slate-500 hover:text-slate-900 transition";
+        }
+      });
+    }
+
+    setMarket("KES");
+  </script>
+</body>
+</html>
